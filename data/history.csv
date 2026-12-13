@@ -493,3 +493,22 @@ date,item_id,item,source,airport,region,vibe,obs_time_utc,temp_f,temp_c,dewpoint
 2026-12-12,PHNL,Honolulu,aviationweather,Daniel K. Inouye International,USA,Island,2026-12-12T10:53:00Z,72.0,22.2,18.3,79,12,21,10.0,,1018.0,VFR
 2026-12-12,PHOG,Maui,aviationweather,Kahului Airport,USA,Island,2026-12-12T10:54:00Z,71.1,21.7,18.3,81,14,24,10.0,,1017.4,VFR
 2026-12-12,TJSJ,San Juan,aviationweather,Luis Muñoz Marín International,Mexico & Caribbean,Island,2026-12-12T10:56:00Z,77.0,25.0,22.8,88,0,,10.0,,1017.4,VFR
+2026-12-13,KAUS,Austin,aviationweather,Austin-Bergstrom International,USA,Bachelorette,2026-12-13T04:53:00Z,61.0,16.1,14.4,90,3,,10.0,,1011.3,VFR
+2026-12-13,KBNA,Nashville,aviationweather,Nashville International,USA,Bachelorette,2026-12-13T04:53:00Z,48.0,8.9,1.7,61,7,,10.0,2600,1019.7,MVFR
+2026-12-13,KCHS,Charleston,aviationweather,Charleston International,USA,Southern charm,2026-12-13T04:56:00Z,54.0,12.2,8.3,77,11,,10.0,14000,1024.8,VFR
+2026-12-13,KJFK,New York City,aviationweather,John F. Kennedy International,USA,City,2026-12-13T04:51:00Z,42.1,5.6,0.0,67,5,,10.0,,1028.5,VFR
+2026-12-13,KLAS,Las Vegas,aviationweather,Harry Reid International,USA,Bachelorette,2026-12-13T04:56:00Z,45.0,7.2,-12.2,24,10,,10.0,,1022.1,VFR
+2026-12-13,KMIA,Miami,aviationweather,Miami International,USA,Beach,2026-12-13T04:53:00Z,75.0,23.9,15.0,57,10,19,10.0,25000,1022.4,VFR
+2026-12-13,KPHX,Scottsdale,aviationweather,Phoenix Sky Harbor International,USA,Desert & spa,2026-12-13T04:51:00Z,57.0,13.9,2.2,45,7,,10.0,,1012.6,VFR
+2026-12-13,KSAV,Savannah,aviationweather,Savannah/Hilton Head International,USA,Southern charm,2026-12-13T04:53:00Z,55.9,13.3,11.1,87,4,,10.0,15000,1025.1,VFR
+2026-12-13,LEBL,Barcelona,aviationweather,Josep Tarradellas Barcelona–El Prat,Europe,Beach,2026-12-13T05:00:00Z,42.8,6.0,4.0,87,13,,6.0,,1024.0,VFR
+2026-12-13,LFPG,Paris,aviationweather,Charles de Gaulle,Europe,City,2026-12-13T05:00:00Z,50.0,10.0,9.0,94,13,,6.0,4600,1017.0,VFR
+2026-12-13,LGAV,Athens,aviationweather,Athens International (Greek islands gateway),Europe,Island,2026-12-13T04:50:00Z,46.4,8.0,0.0,57,10,,6.0,,1017.0,VFR
+2026-12-13,LIRF,Rome,aviationweather,Leonardo da Vinci–Fiumicino,Europe,City,2026-12-13T04:50:00Z,33.8,1.0,-2.0,80,3,,6.0,,1022.0,VFR
+2026-12-13,LPPT,Lisbon,aviationweather,Humberto Delgado,Europe,City,2026-12-13T05:00:00Z,41.0,5.0,5.0,100,2,,6.0,,1026.0,VFR
+2026-12-13,MMSD,Cabo San Lucas,aviationweather,Los Cabos International,Mexico & Caribbean,Beach,2026-12-13T04:41:00Z,66.2,19.0,11.0,60,5,,6.0,,1015.0,VFR
+2026-12-13,MMUN,Cancún,aviationweather,Cancún International,Mexico & Caribbean,Beach,2026-12-13T04:42:00Z,82.4,28.0,24.0,79,11,,7.0,10000,1016.0,VFR
+2026-12-13,MYNN,Nassau,aviationweather,Lynden Pindling International,Mexico & Caribbean,Island,2026-12-13T05:00:00Z,75.2,24.0,17.0,65,11,,6.0,,1023.1,VFR
+2026-12-13,PHNL,Honolulu,aviationweather,Daniel K. Inouye International,USA,Island,2026-12-13T04:53:00Z,73.9,23.3,18.9,76,8,,10.0,5000,1018.0,VFR
+2026-12-13,PHOG,Maui,aviationweather,Kahului Airport,USA,Island,2026-12-13T04:54:00Z,72.0,22.2,18.3,79,11,,10.0,7000,1017.7,VFR
+2026-12-13,TJSJ,San Juan,aviationweather,Luis Muñoz Marín International,Mexico & Caribbean,Island,2026-12-13T04:56:00Z,79.0,26.1,22.8,82,3,,10.0,,1019.4,VFR
