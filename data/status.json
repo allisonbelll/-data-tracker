@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-12-27T18:29:58Z",
-  "run_date": "2026-12-27",
+  "run_time": "2026-12-28T01:42:21Z",
+  "run_date": "2026-12-28",
   "first_run_date": "2026-11-17",
-  "days_with_success": 41,
+  "days_with_success": 42,
   "items": 19,
   "new_today": [],
   "gone_today": [],
-  "previous_date": "2026-12-26",
+  "previous_date": "2026-12-27",
   "sources": [
     {
       "name": "aviationweather",
